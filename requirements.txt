@@ -1,0 +1,6 @@
+streamlit
+streamlit-webrtc
+av
+numpy
+openai-whisper
+indic-transliteration
